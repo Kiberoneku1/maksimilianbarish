@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пина</title>
+    <style>
+        :root {
+            --primary-color: #ff6b6b;
+            --text-color: #333;
+            --bg-color: #f9f9f9;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            width: 90%;
+            overflow: hidden;
+            text-align: center;
+            padding-bottom: 2rem;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1.5rem;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+
+        .image-container {
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .content {
+            padding: 2rem;
+        }
+
+        ul {
+            text-align: left;
+            list-style-type: none;
+            padding: 0;
+            margin-bottom: 2rem;
+        }
+
+        li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        li:last-child {
+            border-bottom: none;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--text-color);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Пина</h1>
+        </header>
+
+        <div class="image-container">
+            <!-- SVG изображение пингвина -->
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <rect width="200" height="200" fill="#e0f7fa"/>
+                <circle cx="100" cy="100" r="60" fill="#333"/>
+                <ellipse cx="100" cy="110" rx="40" ry="50" fill="#fff"/>
+                <circle cx="85" cy="90" r="5" fill="#fff"/>
+                <circle cx="115" cy="90" r="5" fill="#fff"/>
+                <circle cx="85" cy="90" r="2" fill="#000"/>
+                <circle cx="115" cy="90" r="2" fill="#000"/>
+                <path d="M 90 100 Q 100 110 110 100" stroke="#ff9800" stroke-width="3" fill="none"/>
+                <path d="M 40 100 Q 20 120 40 140" stroke="#333" stroke-width="8" fill="none"/>
+                <path d="M 160 100 Q 180 120 160 140" stroke="#333" stroke-width="8" fill="none"/>
+                <path d="M 80 150 Q 100 170 120 150" stroke="#ff9800" stroke-width="3" fill="none"/>
+            </svg>
+        </div>
+
+        <div class="content">
+            <ul>
+                <li>Милый и пушистый</li>
+                <li>Любит холодную погоду</li>
+                <li>Отлично плавает</li>
+                <li>Ест рыбу</li>
+            </ul>
+
+            <a href="index.html" class="btn">На главную</a>
+        </div>
+    </div>
+
+</body>
+</html>
+
